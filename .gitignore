@@ -1,0 +1,19 @@
+# Arduino / ESP32 Build Artifacts
+build/
+.arduino/
+*.bin
+*.elf
+*.map
+*.hex
+*.o
+*.d
+
+# Editor & OS Metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw BMP Exports
+*.bmp
